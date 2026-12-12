@@ -1,7 +1,74 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="EVEN ALTER", [LIVE] Link trực tiếp PSPS Riau vs Semen Padang 15:30 ngày 12/12 (15:30 - 12/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="EVEN ALTERNAT", PSPS Riau vs Semen Padang 15:30 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
 https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=fe0462045987118787bc0e8e3c303072&wsABSTime=1797111077
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="EVEN ALTERNAT", Persipura Jayapura vs Persela Lamongan 15:30
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel30.m3u8?wsSecret=426f2bc7ce872e199746e8b7d3381827&wsABSTime=1797111085
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/23xmvk8s3venqg8/image/small" group-title="EVEN ALTERNAT", Amalia Cahaya Pratiwi/Siti Fadia Silva Ramadhanti vs Liu Shengshu/Tan Ning 16:50 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel61.m3u8?wsSecret=313aae7ae972441014a856d2725a5985&wsABSTime=1797111325
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/competition/vjxm85f4z3ym6od/image/small" group-title="EVEN ALTERNAT", Anton Shepp/Nikola Slavic vs Carl Emil Overbeck/Oskar Brostrom Poulsen 21:40 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel51.m3u8?wsSecret=d1c0fc6e6214cf388681cea73a329679&wsABSTime=1797111320
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7h1381qdyj/image/small" group-title="EVEN ALTERNAT",Madura United Vs Isenmulang Kalteng [15:30 WIB 12/12/2026]
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
+https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7h1381qdyj/image/small" group-title="EVEN ALTERNAT",Madura United Vs Isenmulang Kalteng [15:30 WIB 12/12/2026]
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
+https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h8x9yq86p/image/small" group-title="EVEN ALTERNAT",Persipura Jayapura Vs Persela Lamongan [15:30 WIB 12/12/2026]
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
+https://live1.quickscoreboardz.com/live/channel30/playlist.m3u8?wsSecret=a5d489fd0caf99b083ccee6cac45384a&wsABSTime=1797112923
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phw49ym2wd/image/small" group-title="EVEN ALTERNAT",Psps Riau Vs Semen Padang [15:30 WIB 12/12/2026]
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
+https://live1.quickscoreboardz.com/live/channel11/playlist.m3u8?wsSecret=01642246f885d993f613aecd2b74d737&wsABSTime=1797112923
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phw49ym2wd/image/small" group-title="EVEN ALTERNAT",Psps Riau Vs Semen Padang [15:30 WIB 12/12/2026]
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
+https://live1.quickscoreboardz.com/live/channel11/playlist.m3u8?wsSecret=01642246f885d993f613aecd2b74d737&wsABSTime=1797112923
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2g9sdnw1m0v/image/small" group-title="EVEN ALTERNAT",Alwi Farhan Vs Chou Tien Chen [17:40 WIB 12/12/2026]
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
+https://live1.quickscoreboardz.com/live/channel61/playlist.m3u8?wsSecret=f01f72192d3813807949db8e058364ae&wsABSTime=1797112928
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2g9sy613m0v/image/small" group-title="EVEN ALTERNAT",Baek Ha Na Lee So Hee Vs Yuki Fukushima Matsumoto Mayu [18:30 WIB 12/12/2026]
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
+https://live1.quickscoreboardz.com/live/channel61/playlist.m3u8?wsSecret=9cea7c97df62a121f3f59b6255f9cd52&wsABSTime=1797112927
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zns5vw7ql0/image/small" group-title="EVEN ALTERNAT",Anders Antonsen Vs Lakshya Sen [19:20 WIB 12/12/2026]
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
+https://live1.quickscoreboardz.com/live/channel61/playlist.m3u8?wsSecret=5daaa153a28c06181e0d389721eb1acf&wsABSTime=1797112926
+
