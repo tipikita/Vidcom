@@ -1,5 +1,10 @@
 #EXTM3U
 
+#EXTINF:-1 group-title="EVEN ALTERNATE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 19:00 WIB Garudayaksa vs Dewa United
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live1.quickscoreboardz.com/live/channel3.m3u8?wsSecret=5942d6e78ff2f92686c879238215ccfe&wsABSTime=1797183377
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekh324grepz/image/small" group-title="EVEN ALTERNAT",15:30 WIB 13/12/2026 Java United F C Vs Psm Makassar
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
