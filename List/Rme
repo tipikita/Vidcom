@@ -1,50 +1,24 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyhzp7dr1ge/image/small" group-title="LIVE ALTERNAT",15:00 WIB Nu Garudayaksa Vs Nu Persikad Depok 
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live1.quickscoreboardz.com/live/channel27/playlist.m3u8?wsSecret=5c5366de2bb49ab1dacf95bbbaf787d2&wsABSTime=1797449822
+#EXTINF:-1 tvg-id="" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="LIVE ALTERNAT",15:30WIB PSM Makassar vs Garudayaksa 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-origin=https://live.chuoichien.tv
+https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="LIVE ALTERNAT",15:30WIB PSM Makassar vs Garudayaksa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-origin=https://live.chuoichien.tv
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l7oqdeh6o4nr510/image/small" group-title="LIVE ALTERNAT",15:00 WIB Persibangga Purbalingga Vs Gresik United
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live1.quickscoreboardz.com/live/channel28/playlist.m3u8?wsSecret=a25c410acbfe5eeeffd7efdd1c2214c9&wsABSTime=1797449823
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phopwzm2wd/image/small" group-title="LIVE ALTERNAT",15:00 WIB Persinga Ngawi Vs Persiba Bantul 
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live1.quickscoreboardz.com/live/channel26/playlist.m3u8?wsSecret=8c962a22a549ba1baa3c07020976050d&wsABSTime=1797449822
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergpho7p8r8k0/image/small" group-title="LIVE ALTERNAT",15:30 WIB Persija Jakarta Vs Madura United 
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnhevd4m7vx/image/small" group-title="LIVE ALTERNAT",15:30 WIB Persikotas Nusantara Fc Vs Batavia Fc
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live1.quickscoreboardz.com/live/channel29/playlist.m3u8?wsSecret=ffe5c977dc220c9c511359990e144804&wsABSTime=1797449823
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghg2jlr6od/image/small" group-title="LIVE ALTERNAT",19:00 Borneo Fc Samarinda Vs Ratchaburi 
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dj2ryohk4dnq1zp/image/small" group-title="LIVE ALTERNAT",23:00 WIB Al Fayha Vs Al Nassr
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small" group-title="LIVE ALTERNAT",23:00 WIB Psg Vs Mamelodi Sundowns 
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://media.chuoichientv.net/media/20251115_120343_44e8c120.png" group-title="LIVE ALTERNAT",19:00 WIB Persib Bandung vs Johor Darul Takzim 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-origin=https://live.chuoichien.tv
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://media.chuoichientv.net/media/20251115_120343_44e8c120.png" group-title="LIVE ALTERNAT",19:00 WIB Persib Bandung vs Johor Darul Takzim 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-origin=https://live.chuoichien.tv
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
 
