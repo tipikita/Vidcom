@@ -1,20 +1,36 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh137nm7vx/image/small" group-title="EVEN ALTERNAT",Persita Vs Persebaya [19:00 WIB 18/12/2026]
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergpho876r8k0/image/small" group-title="EVEN ALTERNAT",15.30WIB Penang Fc Vs Negeri Sembilan 
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zhjzloql07/image/small" group-title="EVEN ALTERNAT",Semen Padang Vs Psgc Ciamis [19:00 WIB 18/12/2026]
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hw29eqdyj/image/small" group-title="EVEN ALTERNAT",15.30WIB Melbourne City Vs Melbourne Victory 
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live1.quickscoreboardz.com/live/channel5/playlist.m3u8?wsSecret=7699db3b14076d9ce001f339c9dd9b91&wsABSTime=1797628093
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1ghe757moep/image/small" group-title="EVEN ALTERNAT",Bali United Vs Psim Yogyakarta [19:00 WIB 18/12/2026]
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9vhye4qyox/image/small" group-title="EVEN ALTERNAT",16.00WIB VOLI Nu Ternopil Vs Nu Polesie Zhytomyr
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
+https://live1.quickscoreboardz.com/live/channel80/playlist.m3u8?wsSecret=a5b822afca68988f7f99e7e22552de45&wsABSTime=1797709711
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4wh2pjeql07/image/small" group-title="EVEN ALTERNAT",17.00WIB VOLI Gebze Vs Galatasaray 
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
+https://live3979.zundrixmediapipeline.com/live/channel33.m3u8
+
+#EXTINF:-1 group-title="EVEN ALTERNAT" tvg-logo="https://cdn.sportnanoapi.com/football/competition/06565a2672fc1f85be8c44da526c3820.png",15.30WIB De Red FC VS Persela Lamongan
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
+https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4641298
+
+#EXTINF:-1,group-title="EVEN ALTERNAT" tvg-logo="",tvg-name="Putra: Fajar Merah Gunungkidul vs Viking Bajatara vs Putra: Fajar Merah Gunungkidul",15.00WIB Volleyball - Putra: Fajar Merah Gunungkidul vs Viking Bajatara vs Putra: Fajar Merah Gunungkidul 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308964-13&ch=0
 
