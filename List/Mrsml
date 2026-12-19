@@ -1,16 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergpho876r8k0/image/small" group-title="EVEN ALTERNAT",15.30WIB Penang Fc Vs Negeri Sembilan 
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/3glrw7hw29eqdyj/image/small" group-title="EVEN ALTERNAT",15.30WIB Melbourne City Vs Melbourne Victory 
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#EXTINF:-1 group-title="EVEN ALTERNAT" tvg-logo="https://jalacos.kmjianli.cn/syscm/2026-01-11/65c5f604faa8260eadb608465a22ac3b.jpg?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Persiraja Banda Aceh VS PSMS Medan 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://play.hystreamer.com/live/5011228_F5hd01.m3u8?expire=1797700151&sign=c4ec03a43f87e949ef11572070e69ad2&authkey=cGMsNTM=
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9vhye4qyox/image/small" group-title="EVEN ALTERNAT",16.00WIB VOLI Nu Ternopil Vs Nu Polesie Zhytomyr
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
