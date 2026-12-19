@@ -29,10 +29,17 @@ https://live3979.zundrixmediapipeline.com/live/channel33.m3u8
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4641298
 
-#EXTINF:-1,group-title="EVEN ALTERNAT" tvg-logo="",tvg-name="Putra: Fajar Merah Gunungkidul vs Viking Bajatara vs Putra: Fajar Merah Gunungkidul",15.00WIB Volleyball - Putra: Fajar Merah Gunungkidul vs Viking Bajatara vs Putra: Fajar Merah Gunungkidul 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308964-13&ch=0
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1hxynmojx/image/small" group-title="EVEN ALTERNAT",Persiku Kudus Vs Persikad Depok 
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
+https://live1.quickscoreboardz.com/live/channel11/playlist.m3u8?wsSecret=d6c24382793380757ade438a51dfc10e&wsABSTime=1797728907
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphojn7r8k0/image/small" group-title="EVEN ALTERNAT",Deltras Sidoarjo Vs Kendal Tornado Fc 
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36 Android TV
+https://live1.quickscoreboardz.com/live/channel10/playlist.m3u8?wsSecret=ebaf8ddddf7d5ac3b1c4812477911180&wsABSTime=1797728907
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2ghdpom0ve/image/small" group-title="EVEN ALTERNAT",19.30WIB Birmingham City Vs West Ham
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
